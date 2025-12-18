@@ -1,0 +1,326 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', system-ui, sans-serif;
+    background: url("../../images/background/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.machine-container {
+    width: 1100px;
+    height: 850px;
+    background: #363636;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px #000000b3;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.machine-content {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+}
+
+/* Contenedor con los productos */
+.products-container {
+    flex: 3;
+    background: #272727;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.products {
+    flex: 1;
+    background: #303030;
+    border-radius: 10px;
+    border: 3px solid #727272;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.product-card {
+    background: #3a3a3a;
+    border-radius: 12px;
+    padding: 12px;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    gap: 10px;
+    box-shadow: 0 6px 16px #000000b3;
+}
+
+.img-product {
+    width: 100%;
+    height: auto;
+    background: #2b2b2b;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.img-product img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.code-product {
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #fff;
+    background: #1f1f1f;
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 14px;
+}
+
+.box-products,
+.box-exchange {
+    margin-top: 10px;
+    background: #333;
+    border-radius: 10px;
+    box-shadow: inset 0 5px 10px #000000b3;
+}
+
+.box-products {
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-exchange {
+    height: 120px;
+}
+
+.text-product {
+    color: #fff;
+    padding: 15px;
+    font-weight: bold;
+}
+
+.text-exchange {
+    color: #fff;
+    padding: 15px;
+}
+
+.exchange-total {
+    font-weight: bold;
+}
+
+.exchange-money {
+    margin-top: 6px;
+    font-size: 12px;
+}
+
+/* Contenedor con los botones para interactuar con la maquina */
+.actions-container {
+    flex: 1;
+    background: #272727;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.actions-top {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.actions-bottom {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Boton para acceder a admin */
+.btn-admin {
+    align-self: end;
+    padding: 6px 14px;
+    background: #4b4b4b;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-admin:hover {
+    background: #8d040a;
+}
+
+/* Pantalla informativa de la maquina */
+.screen {
+    background: #696969;
+    color: #fff;
+    border-radius: 10px;
+    padding: 12px;
+    height: 65px;
+    font-family: 'Digital-7 Mono', monospace;
+    letter-spacing: 1px;
+    box-shadow: inset 0 0 10px #000000b3;
+}
+
+.screen div {
+    margin-bottom: 5px;
+}
+
+.screen .code,
+.screen .balance {
+    font-size: 18px;
+}
+
+.status-message {
+    font-size: 14px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* Botones para insertar el codigo de productor y aceptar o rechazar */
+.keyboard-code {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 100%;
+}
+
+.btn-key {
+    width: 100%;
+    min-width: 0;
+    display: grid;
+    border-radius: 8px;
+    border: none;
+    background: #ccc;
+    font-size: 14px;
+    font-weight: bold;
+    place-items: center;
+    padding: 10px 0;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.btn-key:hover {
+    background: #a8a8a8;
+}
+
+.btn-key.cancel {
+    background: #ff8e8c;
+    color: #000;
+}
+
+.btn-key.accept {
+    background: #91ff97;
+    color: #000;
+}
+
+.btn-key.cancel:hover {
+    background: #fa6f6c;
+}
+
+.btn-key.accept:hover {
+    background: #59fd61;
+}
+
+.title-balance {
+    color: #f5f5f5;
+}
+
+/* Botones para insertar saldo */
+.keyboard-money {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.btn-money {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #ccc;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-money:hover {
+    background: #ffd700;
+}
+
+/* RESPONSIVE: Tablet */
+@media (max-width: 1024px), (max-height: 900px) {
+    body {
+        height: auto;
+        min-height: 100vh;
+        overflow-y: auto;
+        padding: 15px 10px;
+    }
+
+    .machine-container {
+        width: 95%;
+        height: auto;
+        min-height: 700px;
+        padding: 14px;
+    }
+
+    .machine-content {
+        flex: none;
+        height: auto;
+    }
+
+    .products-container{
+        justify-content: start;
+        gap: 10px;
+    }
+
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+    }
+}
+
+/* RESPONSIVE: Movil */
+@media (max-width: 768px) {
+    .machine-container {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        border-radius: 12px;
+        padding: 12px;
+        margin: 0 auto;
+        background-color: transparent;
+        box-shadow: none;
+    }
+
+    .machine-content {
+        flex-direction: column;
+    }
+
+    .products-container,
+    .actions-container {
+        width: 100%;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6, 1fr);
+    }
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máquina expendedora asiática (ADMIN)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <div class="header">
+            <h1>Gestor de Stock</h1>
+            <button class="btn-exit">Salir</button>
+        </div>
+        <!-- Gestionar los productos para la máquina -->
+        <div class="products-container">
+            <h2>Gestión de productos</h2>
+            <table class="products-table">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Nombre</th>
+                        <th>Precio (€)</th>
+                        <th>Stock</th>
+                        <th>Reponer</th>
+                        <th>Disponible</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    
+        <!-- Gestionar las monedas de la máquina -->
+        <div class="coins-container">
+            <h2>Gestión de Monedas</h2>
+            <div class="coins-content">
+                <div class="coin-action">
+                    <span>0.05€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+                <div class="coin-action">
+                    <span>0.10€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+                <div class="coin-action">
+                    <span>0.20€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+                <div class="coin-action">
+                    <span>0.50€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+                <div class="coin-action">
+                    <span>1.00€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+                <div class="coin-action">
+                    <span>2.00€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+                <div class="coin-action">
+                    <span>5.00€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+                <div class="coin-action">
+                    <span>10.00€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+                <div class="coin-action">
+                    <span>20.00€:</span>
+                    <input type="number" min="1" max="50" value="1">
+                    <button class="btn-action add">Añadir</button>
+                    <button class="btn-action take">Retirar</button>
+                </div>
+            </div>
+        </div>
+    
+        <!-- Quitar el dinero de la máquina -->
+        <button class="btn-take-money">Quitar dinero</button>
+    </div>
+
+    <!-- Modal simple -->
+    <div class="modal-backdrop" id="modal">
+        <div class="modal-card">
+        <div class="modal-header">
+            <h3 class="modal-title" id="modal-title">Titulo</h3>
+        </div>
+        <div class="modal-body">
+            <p class="modal-text"></p>
+        </div>
+        <div class="modal-footer">
+            <button class="btn-modal" type="button">Cerrar</button>
+        </div>
+        </div>
+    </div>
+  
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="./admin.js"></script>
+</body>
+</html>
